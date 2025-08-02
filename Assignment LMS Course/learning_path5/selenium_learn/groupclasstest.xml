@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="5" name="Grouptest">
+  		<groups>
+  			<run>
+  					<!--<include name ="Fist1to5"></include> -->
+ 					<include name ="Next6to10"></include>
+ 			</run>
+  		</groups>
+    <classes>
+      <class name="com.TestNGpro.Groups"/>
+    </classes>
+  </test> <!-- Grouptest -->
+</suite> <!-- Suite -->

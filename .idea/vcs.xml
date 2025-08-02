@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/git/DataStructuresExample" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/git/git_app" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/git/git_clone" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/git/git_new" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/practice/git_practice/srtlinks" vcs="Git" />
+  </component>
+</project>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Before Suite ALL">
+  <test name="Before Test ALL">
+  <method name =" before method">
+    <classes>
+      <class name="com.TestNGpro.TestNgclass"/>
+    </classes>
+    </method>
+  </test> <!-- TestNGpro2XML -->
+</suite> <!-- Suite -->

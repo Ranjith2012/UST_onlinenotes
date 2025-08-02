@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Sample Suite">
+	<parameter name="Price money" value ="1000"></parameter>   <!-- Passsing the price value in Xml file parameter.xml-->
+	<parameter name="Brand of product" value ="Audi"></parameter>
+	<parameter name="Country of product" value ="USA"></parameter>
+  		<test name="Test">
+    		<classes>
+      			<class name="com.TestNGpro2.Parameter"/>
+    		</classes>
+ 		 </test> <!-- Test -->
+</suite> <!-- Suite -->
